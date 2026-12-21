@@ -1,5 +1,5 @@
 #======================================#
-#更新时间2026-09-24
+#更新时间2026-12-21
 #======================================#
 
 # > Polo
@@ -19,9 +19,9 @@ DOMAIN-SUFFIX,emby.wtf
 # > 纸片人
 DOMAIN-SUFFIX,embyplus.org
 
-# > CC 
-DOMAIN,cc.coemn.com
-DOMAIN,cc.embycc.link
+# > CC
+DOMAIN,ccemby.eu.org
+DOMAIN,play.ccisp.eu.org
 
 # > Peach
 DOMAIN,embymv.cc
