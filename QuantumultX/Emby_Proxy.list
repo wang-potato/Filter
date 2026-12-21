@@ -1,12 +1,12 @@
 #======================================#
-#更新时间2026-09-10
+#更新时间2026-12-21
 #======================================#
 
 # > Polo
 DOMAIN-SUFFIX,poloemby.xyz
 DOMAIN-SUFFIX,poloco.org
 
-#> 垃圾影音公益
+#> 垃圾影音
 DOMAIN,cf.xmsl.org
 
 # > 卷毛鼠
@@ -16,15 +16,12 @@ DOMAIN-SUFFIX,cr18.eu.org
 # > 终点站
 DOMAIN-SUFFIX,emby.wtf
 
-# > Misty
-DOMAIN-SUFFIX,misty.cx
-
 # > 纸片人
 DOMAIN-SUFFIX,embyplus.org
 
-# > CC 
-DOMAIN,cc.coemn.com
-DOMAIN,cc.embycc.link
+# > CC
+DOMAIN,ccemby.eu.org
+DOMAIN,play.ccisp.eu.org
 
 # > Peach
 DOMAIN,embymv.cc
@@ -32,4 +29,3 @@ IP-CIDR,193.123.232.141/32,no-resolve
 
 # > 守候影院
 DOMAIN-SUFFIX,cn2gias.uk
-
